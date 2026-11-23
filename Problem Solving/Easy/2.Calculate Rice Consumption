@@ -1,1 +1,13 @@
+// Suppose one day you wake up extremely hungry and become a little monster who eats 4 kg of rice every day.
+// -Someone gives you 12 Mon (480 kg) of rice.
+// -How many days will the rice last?
+// -If one month has 30 days, how many months will the rice last?
+// Write a program to calculate and display the number of days and months.
 
+let dailyConsumption = 4; // kg of rice consumed per day
+let totalRice = 12 * 40; // 12 Mon converted to kg (1 Mon = 40 kg)
+let daysLast = totalRice / dailyConsumption; // Calculate how many days the rice will last
+let monthsLast = daysLast / 30; // Calculate how many months the rice will last
+
+console.log(`The rice will last for ${daysLast} days.`);
+console.log(`The rice will last for ${monthsLast} months.`);
