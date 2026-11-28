@@ -1,1 +1,11 @@
+// You planned to study for 4 hours today. Store this value in a variable named studyTime.
 
+// Later, update the value of studyTime to the actual number of hours you studied today.
+// - If you studied for 0 hours, set the value to 0.
+// - Display the updated value in the console.
+
+let studyTime = 4; // Initial planned study time
+
+// Update the value of studyTime to the actual number of hours studied
+studyTime = 0; // Update to actual hours studied (change this value as needed)
+console.log(`You studied for ${studyTime} hours today.`);
