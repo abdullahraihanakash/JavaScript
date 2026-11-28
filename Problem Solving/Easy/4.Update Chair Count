@@ -1,1 +1,17 @@
+// There are 40 chairs in your classroom.
+// After a few days, 2 chairs become unusable because their legs are broken. Store the updated number of chairs in a variable named chairsCount.
+// A few days later, some senior students from the adjacent room come and take 5 chairs.
+// - Update the value of chairsCount after the 2 chairs become unusable.
+// - Update it again after 5 chairs are taken.
+// - Display the final value in the console.
 
+let chairsCount = 40; // Initial number of chairs
+
+// After 2 chairs become unusable
+chairsCount -= 2; // Update the count after chairs become unusable
+
+// After 5 chairs are taken by senior students
+chairsCount -= 5; // Update the count after chairs are taken
+
+// Display the final value in the console
+console.log(chairsCount);
