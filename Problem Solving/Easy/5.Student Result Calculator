@@ -1,1 +1,11 @@
-
+/*You are developing a simple Student Result Calculator using JavaScript.
+You receive two marks as strings: "56.78" and "12.34". You also have a decimal number 3.14159 and another number 42.45689754.
+Write a JavaScript program that performs the following tasks:
+1. Convert both marks from strings into actual numbers.
+2. Add the two converted marks and display the result.
+3. Convert 3.14159 into an integer and display the result.
+4. Try converting the string "premikBoy" into a number and display the output.
+5. Add 3.456 and 2.789, then display the result with exactly 2 decimal places.
+6. Display 10.5678 and 5.4321 with exactly 1 digit after the decimal point.
+7. Round 42.45689754 to exactly 3 decimal places.
+8. Convert the string "20" into a number, add 10, and display the result.*/
