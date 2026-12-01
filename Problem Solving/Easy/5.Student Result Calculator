@@ -51,4 +51,12 @@ let convertedNumber = Number(strNumber);
 let finalResult = convertedNumber + 10;
 console.log("Result of converting '20' to number and adding 10:", finalResult);
 
-
+/* Output:
+Sum of marks: 68.34
+Integer value of 3.14159: 3
+Conversion of 'premikPurus' to number: NaN
+Sum of 3.456 and 2.789 (2 decimal places): 6.25
+10.5678 with 1 decimal place: 10.6
+5.4321 with 1 decimal place: 5.4
+42.45689754 rounded to 3 decimal places: 42.457
+Result of converting '20' to number and adding 10: 30 */
