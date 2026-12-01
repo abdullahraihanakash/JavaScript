@@ -11,3 +11,7 @@ let monthsLast = daysLast / 30; // Calculate how many months the rice will last
 
 console.log(`The rice will last for ${daysLast} days.`);
 console.log(`The rice will last for ${monthsLast} months.`);
+
+*/ Output:
+The rice will last for 120 days.
+The rice will last for 4 months. */
