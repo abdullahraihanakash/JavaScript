@@ -13,3 +13,7 @@ let remainingMoney = totalMoney % spendingAmount;
 
 console.log("You can spend 75 Taka " + timesSpent + " times.");
 console.log("Remaining money after spending: " + remainingMoney + " Taka.");
+
+/* Output:
+You can spend 75 Taka 6 times.
+Remaining money after spending: 50 Taka. */
