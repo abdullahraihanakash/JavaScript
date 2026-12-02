@@ -15,3 +15,5 @@ chairsCount -= 5; // Update the count after chairs are taken
 
 // Display the final value in the console
 console.log(chairsCount);
+
+// Output: 33
