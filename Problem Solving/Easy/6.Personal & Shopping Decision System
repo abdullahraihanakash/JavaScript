@@ -48,3 +48,8 @@ console.log(examResultMessage);
 let sunny = false;
 let weatherMessage = !sunny ? "Stay home" : "Go out and enjoy the day";
 console.log(weatherMessage);
+
+//7 Shopping Decision:
+let expensive = true;
+let shoppingDecisionMessage = !expensive ? "I will buy this item." : null;
+console.log(shoppingDecisionMessage);
