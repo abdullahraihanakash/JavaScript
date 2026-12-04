@@ -28,3 +28,8 @@ else {
 let age = 16; // Example age
 let ageCategory = (age > 15) ? "Teenager" : "Child";
 console.log(ageCategory);
+
+//3 Login Status:
+let isLoggedIn = true;
+let loginMessage = isLoggedIn ? "Welcome back" : "Please login";
+console.log(loginMessage);
