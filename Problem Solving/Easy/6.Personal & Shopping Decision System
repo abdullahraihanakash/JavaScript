@@ -53,3 +53,12 @@ console.log(weatherMessage);
 let expensive = true;
 let shoppingDecisionMessage = !expensive ? "I will buy this item." : null;
 console.log(shoppingDecisionMessage);
+
+/* Output:
+You will receive 500 Taka cashback.
+Teenager
+Welcome back
+Fill the tank
+Party time
+Stay home
+null */
