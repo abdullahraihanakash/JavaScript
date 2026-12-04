@@ -1,4 +1,4 @@
-You are developing a JavaScript program called Smart Decision Making System. This program will help you make different decisions based on shopping, age, login status, car condition, exam results, and personal preferences.
+/* You are developing a JavaScript program called Smart Decision Making System. This program will help you make different decisions based on shopping, age, login status, car condition, exam results, and personal preferences.
 
 Write a single JavaScript program that performs the following tasks:
 1. Shopping Cashback: You own a shop. If a customer purchases products worth more than 3,000 Taka, they will receive 500 Taka cashback. Otherwise, they will receive 0 Taka cashback. Store the result in a variable named cashback.
@@ -13,4 +13,13 @@ Requirements:
 - Use the Ternary Operator (? :) for tasks 1–5.
 - Use the Logical NOT (!) and Logical AND (&&) operators for tasks 6–7.
 - Display all necessary outputs in the console.
-- Complete everything in a single JavaScript file.
+- Complete everything in a single JavaScript file. */
+
+//1 Shopping Cashback:
+let purchaseAmount = 3500; // Example purchase amount
+if (purchaseAmount > 3000) {
+    console.log("You will receive 500 Taka cashback.");
+}
+else {
+    console.log("You will receive 0 Taka cashback.");
+}
