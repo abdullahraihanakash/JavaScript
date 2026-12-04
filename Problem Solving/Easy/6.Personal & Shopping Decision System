@@ -38,3 +38,8 @@ console.log(loginMessage);
 let isFuelFull = false; 
 let fuelStatusMessage = isFuelFull ? "Ready for a long drive" : "Fill the tank";
 console.log(fuelStatusMessage);
+
+//5 Exam Result:
+let hasPassedExam = true; 
+let examResultMessage = hasPassedExam ? "Party time" : "Next Semester e serious study korbo";
+console.log(examResultMessage);
