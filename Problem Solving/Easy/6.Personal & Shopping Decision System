@@ -43,3 +43,8 @@ console.log(fuelStatusMessage);
 let hasPassedExam = true; 
 let examResultMessage = hasPassedExam ? "Party time" : "Next Semester e serious study korbo";
 console.log(examResultMessage);
+
+//6 Weather Condition:
+let sunny = false;
+let weatherMessage = !sunny ? "Stay home" : "Go out and enjoy the day";
+console.log(weatherMessage);
