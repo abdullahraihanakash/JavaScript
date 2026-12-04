@@ -10,7 +10,7 @@ Write a single JavaScript program that performs the following tasks:
 7. Shopping Decision: Create a boolean variable named expensive. If its value is false, display "I will buy this item." in the console.
 
 Requirements:
-- Use the Ternary Operator (? :) for tasks 1–5.
+- Use the Ternary Operator (? :) for tasks 2–5.
 - Use the Logical NOT (!) and Logical AND (&&) operators for tasks 6–7.
 - Display all necessary outputs in the console.
 - Complete everything in a single JavaScript file. */
@@ -33,3 +33,8 @@ console.log(ageCategory);
 let isLoggedIn = true;
 let loginMessage = isLoggedIn ? "Welcome back" : "Please login";
 console.log(loginMessage);
+
+//4 Car Fuel Status:
+let isFuelFull = false; 
+let fuelStatusMessage = isFuelFull ? "Ready for a long drive" : "Fill the tank";
+console.log(fuelStatusMessage);
