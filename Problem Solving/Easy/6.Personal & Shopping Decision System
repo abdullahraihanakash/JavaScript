@@ -1,1 +1,16 @@
+You are developing a JavaScript program called Smart Decision Making System. This program will help you make different decisions based on shopping, age, login status, car condition, exam results, and personal preferences.
 
+Write a single JavaScript program that performs the following tasks:
+1. Shopping Cashback: You own a shop. If a customer purchases products worth more than 3,000 Taka, they will receive 500 Taka cashback. Otherwise, they will receive 0 Taka cashback. Store the result in a variable named cashback.
+2. Age Category: Check a person's age. If their age is greater than 15, display "Teenager". Otherwise, display "Child".
+3. Login Status: Create a boolean variable named isLoggedIn. If its value is true, display "Welcome back". Otherwise, display "Please login".
+4. Car Fuel Status: Create a boolean variable to check whether your car's fuel tank is full. If it is full, display "Ready for a long drive". Otherwise, display "Fill the tank".
+5. Exam Result: Check whether you have passed your examination. If you pass, display "Party time". Otherwise, display "Next Semester e serious study korbo".
+6. Weather Condition: Create a boolean variable named sunny. If its value is false, display "Stay home" in the console.
+7. Shopping Decision: Create a boolean variable named expensive. If its value is false, display "I will buy this item." in the console.
+
+Requirements:
+- Use the Ternary Operator (? :) for tasks 1–5.
+- Use the Logical NOT (!) and Logical AND (&&) operators for tasks 6–7.
+- Display all necessary outputs in the console.
+- Complete everything in a single JavaScript file.
