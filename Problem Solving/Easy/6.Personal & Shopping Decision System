@@ -23,3 +23,8 @@ if (purchaseAmount > 3000) {
 else {
     console.log("You will receive 0 Taka cashback.");
 }
+
+//2 Age Category:
+let age = 16; // Example age
+let ageCategory = (age > 15) ? "Teenager" : "Child";
+console.log(ageCategory);
