@@ -31,3 +31,9 @@ if (fruits.includes("Mango")) {
 else {
     console.log("Mango is not available")
 }
+
+//Task 2: Find Member Position
+const members = ["Babul", "Alif", "Choton"];
+const indexBabul = members.indexOf("Babul");
+console.log(`Index of Babul: ${indexBabul}`);
+
