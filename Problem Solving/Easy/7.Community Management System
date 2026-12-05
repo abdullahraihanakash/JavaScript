@@ -1,1 +1,28 @@
+/* You are developing a JavaScript-based Community Management System. The system stores information about fruits, members, cities, weather conditions, and sports activities.
 
+Write a single JavaScript program that performs the following tasks:
+
+1. Fruit Availability: Create an array named fruits containing "Apple", "Banana", "Mango", "Litchi". Check whether "Mango" exists in the array.
+- If it exists, display "Mango is available".
+- Otherwise, display "Mango is not available".
+2. Find Member Position: Create an array named members containing "Babul", "Alif", and "Choton". Find and display the index of "Babul".
+
+3. Correct Member Position: Create an array named friends containing "Biman", "Rifat", and "Rajib". Suppose you want to find "Rifat" but accidentally search for another name first. Write a program to find and display the correct index of "Rifat".
+
+4. City Search: Create an array named cities containing "Dhaka", "Chittagong", and "Sylhet". Add "rajshahi" to the array.
+- Check whether "Rajshahi" exists in the array.
+- Display the result.
+- Remember that JavaScript is case-sensitive.
+5. Weather Checking System: Create an array named weather containing "Dighi", "Megh", "Brishti", and "Borsha".
+- Check whether "Brishti" exists in the array.
+- If it exists, display "I need umbrella".
+- Otherwise, display "No rain no pain".
+6. Sports Search: Create an array named sports containing "Football", "Cricket", and "Volleyball". Check whether "Badminton" exists in the array.
+- Display whether the sport is available or not.
+Requirements:
+- Use JavaScript arrays.
+- Practice includes() and indexOf() methods.
+- Understand how JavaScript handles array elements that do not exist.
+- Understand case-sensitive string searching.
+- Display all results using console.log().
+- Complete everything in a single JavaScript file. */
