@@ -58,3 +58,11 @@ if (weather.includes("Brishti")) {
 } else {
     console.log("No rain no pain");
 }
+
+//Task 6: Sports Search
+const sports = ["Football", "Cricket", "Volleyball"];
+if (sports.includes("Badminton")) {
+    console.log("Badminton is available");
+} else {
+    console.log("Badminton is not available");
+}
