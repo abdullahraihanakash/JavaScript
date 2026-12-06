@@ -51,3 +51,10 @@ if (cities.includes("Rajshahi")) {
     console.log("Rajshahi is not available");
 }
 
+//Task 5: Weather Checking System
+const weather = ["Dighi", "Megh", "Brishti", "Borsha"];
+if (weather.includes("Brishti")) {
+    console.log("I need umbrella");
+} else {
+    console.log("No rain no pain");
+}
