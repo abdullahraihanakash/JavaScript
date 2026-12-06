@@ -41,3 +41,13 @@ console.log(`Index of Babul: ${indexBabul}`);
 const friends = ["Biman", "Rifat", "Rajib"];
 const indexRifat = friends.indexOf("Rifat");
 console.log(`Index of Rifat: ${indexRifat}`);
+
+//Task 4: City Search
+const cities = ["Dhaka", "Chittagong", "Sylhet"];
+cities.push("rajshahi");
+if (cities.includes("Rajshahi")) {
+    console.log("Rajshahi is available");
+} else {
+    console.log("Rajshahi is not available");
+}
+
