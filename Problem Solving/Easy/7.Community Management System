@@ -37,3 +37,7 @@ const members = ["Babul", "Alif", "Choton"];
 const indexBabul = members.indexOf("Babul");
 console.log(`Index of Babul: ${indexBabul}`);
 
+//Task 3: Correct Member Position
+const friends = ["Biman", "Rifat", "Rajib"];
+const indexRifat = friends.indexOf("Rifat");
+console.log(`Index of Rifat: ${indexRifat}`);
